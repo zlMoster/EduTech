@@ -1,0 +1,47 @@
+.hero {
+  background-color: #2456c9;
+  min-height: 90vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px 20px;
+}
+
+.hero-container {
+  text-align: center;
+  color: white;
+
+  max-width: 700px;
+}
+
+.hero-title {
+  font-size: 52px;
+  margin-bottom: 20px;
+}
+
+.hero-text {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.hero-button {
+  background-color: white;
+  color: #2563eb;
+
+  border: none;
+  padding: 14px 32px;
+
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-button:hover {
+  background-color: #dbeafe;
+}

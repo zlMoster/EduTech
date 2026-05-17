@@ -1,16 +1,18 @@
-import Header from './components/Header'
-import HeroSection from './components/HeroSection'
-import ServiceCard from './components/ServiceCard'
-import Highlights from './components/Highlights'
-import Footer from './components/Footer'
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import services from './data/services'
+import Header from "./components/Header";
+import HeroSection from "./components/HeroSection";
+import ServiceCard from "./components/ServiceCard";
+import Highlights from "./components/Highlights";
+import Footer from "./components/Footer";
 
-function App() {
+import Contato from "./pages/Contato";
+
+import services from "./data/services";
+
+function Home() {
   return (
     <>
-      <Header />
-
       <HeroSection />
 
       <section id="recursos" className="container py-5">
@@ -18,6 +20,7 @@ function App() {
         <h2 className="text-center mb-5">Recursos da Plataforma</h2>
 
         <div className="row g-4">
+
           {services.map((service) => (
             <ServiceCard
               key={service.id}
@@ -26,15 +29,30 @@ function App() {
               icon={service.icon}
             />
           ))}
+
         </div>
 
       </section>
 
       <Highlights/>
-
-      <Footer />
     </>
-  )
+  );
+  
+    <BrowserRouter>
+
+      <Header/>
+
+      <Routes>
+
+        <Route path="/" element={<Home />} />
+
+        <Route path="/contato" element={<Contato />} />
+
+      </Routes>
+
+      <Footer/>
+
+    </BrowserRouter>
 }
 
-export default App
+export default App;

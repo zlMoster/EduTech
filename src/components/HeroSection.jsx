@@ -1,19 +1,21 @@
+import "../styles/heroSection.css";
+
 function HeroSection() {
   return (
-    <section id="inicio" className="hero text-white d-flex align-items-center">
+    <section id="inicio" className="hero">
 
-      <div className="container text-center">
+      <div className="hero-container">
 
-        <h1>Plataforma Educacional Online</h1>
+        <h1 className="hero-title">Plataforma Educacional Online</h1>
 
-        <p className="mt-3">Aprenda com cursos online de forma simples e prática.</p>
+        <p className="hero-text">Aprenda com cursos online de forma simples e prática.</p>
 
-        <button className="btn btn-light mt-4">Saiba Mais</button>
+        <button className="hero-button">Saiba Mais</button>
 
       </div>
 
     </section>
-  )
+  );
 }
 
-export default HeroSection
+export default HeroSection;

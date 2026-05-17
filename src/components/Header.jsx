@@ -1,27 +1,23 @@
 import "../styles/header.css";
+import { Link } from "react-router-dom";
 
 function Header() {
   return (
     <header className="header">
       <div className="header-container">
 
-        <a className="logo" href="#inicio"> EduTech</a>
+        <Link className="logo" to="/">EduTech</Link>
 
         <nav className="nav-menu">
           <ul className="nav-list">
 
-            <li>
-              <a className="nav-link" href="#inicio">Início</a>
-            </li>
+            <Link className="nav-link" to="/">Início</Link>
 
             <li>
               <a className="nav-link" href="#recursos">Recursos</a>
             </li>
 
-            <li>
-              <a className="nav-link" href="#contato">Contato</a>
-            </li>
-
+            <Link className="nav-link" to="/contato">Contato</Link>
           </ul>
         </nav>
 

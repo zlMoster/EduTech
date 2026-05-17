@@ -38,6 +38,11 @@
   transition: 0.3s;
 }
 
+.nav-link:visited {
+  color: white;
+}
+
 .nav-link:hover {
   color: #dbeafe;
 }
+
