@@ -1,35 +1,33 @@
+import "../styles/header.css";
+
 function Header() {
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-primary py-3">
-      <div className="container">
+    <header className="header">
+      <div className="header-container">
 
-        <a className="navbar-brand fw-bold" href="#inicio">EduTech</a>
+        <a className="logo" href="#inicio"> EduTech</a>
 
-        <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
-          <span className="navbar-toggler-icon"></span>
-        </button>
+        <nav className="nav-menu">
+          <ul className="nav-list">
 
-        <div className="collapse navbar-collapse" id="menu">
-          <ul className="navbar-nav ms-auto">
-
-            <li className="nav-item">
+            <li>
               <a className="nav-link" href="#inicio">Início</a>
             </li>
 
-            <li className="nav-item">
+            <li>
               <a className="nav-link" href="#recursos">Recursos</a>
             </li>
 
-            <li className="nav-item">
+            <li>
               <a className="nav-link" href="#contato">Contato</a>
             </li>
 
           </ul>
-        </div>
+        </nav>
 
       </div>
-    </nav>
-  )
+    </header>
+  );
 }
 
-export default Header
+export default Header;

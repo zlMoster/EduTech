@@ -1,0 +1,14 @@
+footer {
+  background-color: #2456c9;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
