@@ -1,12 +1,12 @@
 .header {
   background-color: #2456c9;
-  padding: 18px 40px;
+  padding: 10px;
+  
 }
 
 .header-container {
   max-width: 1200px;
   margin: 0 auto;
-
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -29,7 +29,6 @@
 .nav-list {
   display: flex;
   gap: 24px;
-
   list-style: none;
 }
 

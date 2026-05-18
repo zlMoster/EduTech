@@ -84,7 +84,7 @@ function Resources() {
 
       </div>
 
-      <Footer />
+      <Footer/>
     </>
   )
 }

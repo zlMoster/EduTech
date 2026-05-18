@@ -8,31 +8,24 @@ function Header() {
 
       <div className="header-container">
 
-        <Link className="logo" to="/">
-          EduTech
-        </Link>
+      
+        <Link className="logo" to="/">EduTech</Link>
 
         <nav className="nav-menu">
 
-          <ul className="nav-list">
+        <ul className="nav-list">
 
-            <li>
-              <Link className="nav-link" to="/">
-                Início
-              </Link>
-            </li>
+        <li>
+          <Link className="nav-link" to="/"> Início</Link>
+        </li>
 
-            <li>
-              <Link className="nav-link" to="/recursos">
-                Recursos
-              </Link>
-            </li>
+        <li>
+          <Link className="nav-link" to="/recursos">Recursos</Link>
+        </li>
 
-            <li>
-              <Link className="nav-link" to="/contato">
-  Contato
-</Link>
-            </li>
+        <li>
+         <Link className="nav-link" to="/contato">Contato</Link>
+        </li>
 
           </ul>
 

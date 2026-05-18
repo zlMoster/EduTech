@@ -9,15 +9,13 @@ import services from '../data/services'
 function Home() {
   return (
     <>
-      <Header />
+      <Header/>
 
-      <HeroSection />
+      <HeroSection/>
 
       <section id="recursos" className="container py-5">
 
-        <h2 className="text-center mb-5">
-          Recursos da Plataforma
-        </h2>
+        <h2 className="text-center mb-5">Recursos da Plataforma</h2>
 
         <div className="row g-4">
           {services.map((service) => (
@@ -33,9 +31,9 @@ function Home() {
 
       </section>
 
-      <Highlights />
+      <Highlights/>
 
-      <Footer />
+      <Footer/>
     </>
   )
 }

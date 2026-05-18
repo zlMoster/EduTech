@@ -7,18 +7,14 @@ function ServiceCard({ title, description, icon: Icon, link }) {
       <div className="card h-100 shadow border-0 text-center p-4">
 
         <div className="mb-3">
-          <Icon size={55} className="text-primary" />
+          <Icon size={55} className="text-primary"/>
         </div>
 
         <h4>{title}</h4>
 
-        <p className="text-muted">
-          {description}
-        </p>
+        <p className="text-muted">{description}</p>
 
-        <Link to={link} className="btn btn-primary mt-3">
-          Saiba Mais
-        </Link>
+        <Link to={link} className="btn btn-primary mt-3">Saiba Mais</Link>
 
       </div>
 
