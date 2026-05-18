@@ -4,9 +4,10 @@ import Footer from "../components/Footer";
 import "../styles/comunidade.css";
 
 function Comunidade() {
+  // Página de comunidade que mostra como os alunos interagem e se apoiam na plataforma
   return (
     <>
-      <Header />
+      <Header/>
 
       <section className="comunidade-page">
 
@@ -17,16 +18,18 @@ function Comunidade() {
           <img className="comunidade-image" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
             alt="Comunidade"/>
 
+          {/* Texto de descrição da comunidade */}
           <p className="comunidade-text"> A comunidade da EduTech conecta alunos e professores em um ambiente colaborativo e moderno.</p>
 
           <p className="comunidade-text"> Os usuários podem compartilhar experiências, trocar conhecimentos e participar de discussões relacionadas aos cursos da plataforma.</p>
 
           <p className="comunidade-text"> Isso ajuda no desenvolvimento pessoal e profissional dos estudantes, além de fortalecer o aprendizado coletivo.</p>
 
-          <h3 className="comunidade-subtitle"> Vantagens</h3>
+          <h3 className="comunidade-subtitle"> Vantagens</h3> {/* Parte de vantagem */}
 
           <ul className="comunidade-list">
 
+            {/* Texto de descrição das vatagens*/}
             <li className="comunidade-item">Troca de experiências</li>
 
             <li className="comunidade-item">Maior interação entre alunos</li>

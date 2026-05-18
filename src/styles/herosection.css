@@ -1,18 +1,15 @@
 .hero {
   background-color: #2456c9;
   min-height: 90vh;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   padding: 40px 20px;
 }
 
 .hero-container {
   text-align: center;
   color: white;
-
   max-width: 700px;
 }
 
@@ -30,10 +27,8 @@
 .hero-button {
   background-color: white;
   color: #2563eb;
-
   border: none;
   padding: 14px 32px;
-
   border-radius: 8px;
   font-size: 16px;
   font-weight: bold;

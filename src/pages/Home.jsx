@@ -7,6 +7,7 @@ import Footer from '../components/Footer'
 import services from '../data/services'
 
 function Home() {
+  // Página inicial que combina o cabeçalho, seção principal, cards de recursos, destaques e rodapé
   return (
     <>
       <Header/>

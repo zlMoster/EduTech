@@ -6,64 +6,50 @@
 .certificados-container {
   max-width: 900px;
   margin: 0 auto;
-
   text-align: center;
 }
 
 .certificados-title {
   font-size: 42px;
   color: #1e293b;
-
   margin-bottom: 30px;
 }
 
 .certificados-image {
   width: 100%;
   max-width: 500px;
-
   border-radius: 14px;
-
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
-
   margin-bottom: 30px;
 }
 
 .certificados-text {
   font-size: 18px;
   color: #475569;
-
   line-height: 1.8;
-
   margin-bottom: 20px;
 }
 
 .certificados-subtitle {
   margin-top: 50px;
   margin-bottom: 25px;
-
   font-size: 30px;
   color: #2563eb;
 }
 
 .certificados-list {
   list-style: none;
-
   max-width: 600px;
   margin: 0 auto;
-
   padding: 0;
 }
 
 .certificados-item {
   background-color: #f8fafc;
-
   margin-bottom: 15px;
   padding: 18px;
-
   border-radius: 10px;
-
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-
   font-size: 17px;
   color: #334155;
 }

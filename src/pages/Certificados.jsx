@@ -4,9 +4,10 @@ import Footer from "../components/Footer";
 import "../styles/certificados.css";
 
 function Certificados() {
+  // Página de certificados que apresenta o benefício dos certificados digitais da plataforma
   return (
     <>
-      <Header />
+      <Header/>
 
       <section className="certificados-page">
 
@@ -23,10 +24,11 @@ function Certificados() {
 
           <p className="certificados-text"> Todo o processo é rápido e digital, permitindo que o aluno tenha acesso imediato ao documento após concluir suas atividades.</p>
 
-          <h3 className="certificados-subtitle">Vantagens</h3>
+          <h3 className="certificados-subtitle">Vantagens</h3> {/* Parte de vantagem */}
 
           <ul className="certificados-list">
 
+            {/* Texto de descrição das vatagens*/}
             <li className="certificados-item">Certificados digitais rápidos</li>
 
             <li className="certificados-item">Valorização profissional</li>

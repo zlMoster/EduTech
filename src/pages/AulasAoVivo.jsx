@@ -4,9 +4,10 @@ import Footer from "../components/Footer";
 import "../styles/aulasAoVivo.css";
 
 function AulasAoVivo() {
+  // Página de aulas ao vivo que mostra benefícios e descrição
   return (
     <>
-      <Header />
+      <Header/>
 
       <section className="aulas-page">
 
@@ -15,19 +16,20 @@ function AulasAoVivo() {
           <h1 className="aulas-title">Aulas ao Vivo</h1>
 
           <img className="aulas-image" src="https://images.unsplash.com/photo-1509062522246-3755977927d7" 
-          alt="Aulas ao Vivo"/>
+          alt="Aulas ao Vivo"/> {/* Imagem de ilustração das aulas ao vivo */}
 
-          <p className="aulas-text">A EduTech também oferece aulas ao vivo para aumentar a interação entre alunos e professores.</p>
+          <p className="aulas-text">A EduTech também oferece aulas ao vivo para aumentar a interação entre alunos e professores.</p> {/* Texto de descrição das aulas ao vivo */}
 
           <p className="aulas-text">Durante as aulas, os estudantes podem tirar dúvidas em tempo real, participar de atividades e acompanhar explicações mais detalhadas.</p>
 
           <p className="aulas-text"> Essa experiência torna o aprendizado mais dinâmico e ajuda no melhor aproveitamento dos conteúdos estudados.</p>
 
-          <h3 className="aulas-subtitle">Vantagens</h3>
+          <h3 className="aulas-subtitle">Vantagens</h3> {/* Parte de vantagem */}
 
           <ul className="aulas-list">
 
-            <li className="aulas-item">Interação em tempo real</li>
+            {/* Texto de descrição das vatagens*/}
+            <li className="aulas-item">Interação em tempo real</li> 
 
             <li className="aulas-item">Melhor acompanhamento dos professores</li>
 

@@ -6,6 +6,7 @@ import Footer from '../components/Footer'
 import '../styles/resources.css'
 
 function Resources() {
+  // Página de recursos que mostra links rápidos para cursos, certificados, aulas ao vivo e comunidade
   return (
     <div className="resources-wrapper">
 

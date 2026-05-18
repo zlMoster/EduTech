@@ -4,9 +4,10 @@ import Footer from "../components/Footer";
 import "../styles/cursosOnline.css";
 
 function CursosOnline() {
+  // Página de cursos online que apresenta a oferta de cursos e suas vantagens
   return (
     <>
-      <Header />
+      <Header/>
 
       <section className="cursos-page">
 

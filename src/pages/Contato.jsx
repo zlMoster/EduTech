@@ -4,9 +4,10 @@ import Footer from "../components/Footer";
 import "../styles/contato.css";
 
 function Contato() {
+  // Página de contato com formulário para o usuário enviar dúvidas ou sugestões
   return (
     <>
-      <Header />
+      <Header/>
 
       <section className="contato">
 
@@ -18,6 +19,7 @@ function Contato() {
 
           <form className="contato-form">
 
+            {/* Parte para colocar as informações do usuário */}
             <input type="text" placeholder="Seu nome" className="contato-input"/>
 
             <input type="email" placeholder="Seu email" className="contato-input"/>

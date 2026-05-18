@@ -19,6 +19,7 @@ Vite
 React Router DOM
 Bootstrap
 React Icons 
+Lucide React
 
 Instruções de cada página 
 
