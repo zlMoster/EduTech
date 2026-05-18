@@ -1,7 +1,7 @@
 .header {
   background-color: #2456c9;
   padding: 10px;
-  
+
 }
 
 .header-container {
@@ -33,9 +33,15 @@
 }
 
 .nav-link {
-  color: white;
+  color: white !important;
   text-decoration: none;
+
+  font-size: 19px !important;
+  font-weight: 500;
+
+  transition: 0.3s;
 }
+
 
 
 .nav-link:visited {
@@ -45,4 +51,20 @@
 .nav-link:hover,
 .logo:hover {
   color: #dbeafe;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: white;
+  text-decoration: none;
+
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.logo-icon {
+  font-size: 30px;
 }

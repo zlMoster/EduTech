@@ -1,18 +1,31 @@
-# React + Vite
+Nome da dupla:
+Gustavo Henrique Nunes de Oliveira
+Matheus Alves Costa
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+O projeto possui as seguintes páginas:
 
-Currently, two official plugins are available:
+Home
+Aulas ao Vivo
+Cursos Online
+Certificados
+Comunidade
+Recursos
+Contato
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O projeto possui as seguintes tecnologias 
 
-## React Compiler
+React
+Vite
+React Router DOM
+Bootstrap
+React Icons 
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+Instruções de cada página 
 
-Note: This will impact Vite dev & build performances.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Home: página inicial com visão geral dos serviços e destaques.
+Aulas ao vivo: lista ou informações sobre transmissões em tempo real e eventos ao vivo.
+Cursos Online: catálogo dos cursos disponíveis para aprendizado.
+Certificados: área com detalhes sobre emissão de certificados e comprovação de conclusão.
+Comunidade: seção para engajamento, suporte e interação entre alunos.
+Recursos: materiais, conteúdos extras e links úteis para o estudo.
+Contato: formulário ou informações de contato para dúvidas e suporte.

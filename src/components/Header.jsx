@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { FaGraduationCap } from "react-icons/fa";
 
 import "../styles/header.css"
 
@@ -9,7 +10,7 @@ function Header() {
       <div className="header-container">
 
       
-        <Link className="logo" to="/">EduTech</Link>
+        <Link className="logo" to="/"><FaGraduationCap className="logo-icon" />EduTech</Link>
 
         <nav className="nav-menu">
 

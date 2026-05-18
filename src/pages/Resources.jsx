@@ -3,89 +3,67 @@ import { Link } from 'react-router-dom'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
 
+import '../styles/resources.css'
+
 function Resources() {
   return (
-    <>
-      <Header />
+    <div className="resources-wrapper">
 
-      <div className="container py-5">
+      <Header/>
 
-        <h1 className="text-center mb-5">
-          Recursos da Plataforma
-        </h1>
+      <main className="resources-container">
 
-        <div className="row g-4">
+        <h1 className="resources-title">Recursos da Plataforma</h1>
 
-          <div className="col-md-6">
-            <div className="card p-4 h-100">
+        <div className="resources-grid">
 
-              <h3>Cursos Online</h3>
+          <div className="resource-card">
 
-              <p>
-                Cursos modernos para melhorar seu aprendizado.
-              </p>
+            <h3>Cursos Online</h3>
 
-              <Link to="/cursos-online" className="btn btn-primary">
-                Ver Mais
-              </Link>
+            <p>Cursos modernos para melhorar seu aprendizado.</p>
 
-            </div>
+            <Link to="/cursos-online" className="resource-button">Ver Mais</Link>
+
           </div>
 
-          <div className="col-md-6">
-            <div className="card p-4 h-100">
+          <div className="resource-card">
 
-              <h3>Certificados</h3>
+            <h3>Certificados</h3>
 
-              <p>
-                Certificados digitais reconhecidos.
-              </p>
+            <p>Certificados digitais reconhecidos.</p>
 
-              <Link to="/certificados" className="btn btn-primary">
-                Ver Mais
-              </Link>
+            <Link to="/certificados" className="resource-button">Ver Mais</Link>
 
-            </div>
           </div>
 
-          <div className="col-md-6">
-            <div className="card p-4 h-100">
+          <div className="resource-card">
 
-              <h3>Aulas ao Vivo</h3>
+            <h3>Aulas ao Vivo</h3>
 
-              <p>
-                Aulas em tempo real com professores.
-              </p>
+            <p>Aulas em tempo real com professores.</p>
 
-              <Link to="/aulas-ao-vivo" className="btn btn-primary">
-                Ver Mais
-              </Link>
+            <Link to="/aulas-ao-vivo" className="resource-button">Ver Mais</Link>
 
-            </div>
           </div>
 
-          <div className="col-md-6">
-            <div className="card p-4 h-100">
+          <div className="resource-card">
 
-              <h3>Comunidade</h3>
+            <h3>Comunidade</h3>
 
-              <p>
-                Interação entre alunos e professores.
-              </p>
+            <p>Interação entre alunos e professores.</p>
 
-              <Link to="/comunidade" className="btn btn-primary">
-                Ver Mais
-              </Link>
+            <Link to="/comunidade" className="resource-button">Ver Mais</Link>
 
-            </div>
           </div>
 
         </div>
 
-      </div>
+      </main>
 
       <Footer/>
-    </>
+
+    </div>
   )
 }
 
