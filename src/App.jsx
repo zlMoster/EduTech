@@ -1,58 +1,35 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { Routes, Route } from 'react-router-dom'
 
-import Header from "./components/Header";
-import HeroSection from "./components/HeroSection";
-import ServiceCard from "./components/ServiceCard";
-import Highlights from "./components/Highlights";
-import Footer from "./components/Footer";
+import Home from './pages/Home'
+import Resources from './pages/Resources'
 
-import Contato from "./pages/Contato";
+import CursosOnline from './pages/CursosOnline'
+import Certificados from './pages/Certificados'
+import AulasAoVivo from './pages/AulasAoVivo'
+import Comunidade from './pages/Comunidade'
 
-import services from "./data/services";
+import Contato from './pages/Contato'
 
-function Home() {
+function App() {
   return (
-    <>
-      <HeroSection />
+    <Routes>
 
-      <section id="recursos" className="container py-5">
+      <Route path="/" element={<Home />} />
 
-        <h2 className="text-center mb-5">Recursos da Plataforma</h2>
+      <Route path="/recursos" element={<Resources />} />
 
-        <div className="row g-4">
+      <Route path="/cursos-online" element={<CursosOnline />} />
 
-          {services.map((service) => (
-            <ServiceCard
-              key={service.id}
-              title={service.title}
-              description={service.description}
-              icon={service.icon}
-            />
-          ))}
+      <Route path="/certificados" element={<Certificados />} />
 
-        </div>
+      <Route path="/aulas-ao-vivo" element={<AulasAoVivo />} />
 
-      </section>
+      <Route path="/comunidade" element={<Comunidade />} />
 
-      <Highlights/>
-    </>
-  );
-  
-    <BrowserRouter>
+      <Route path="/contato" element={<Contato />} />
 
-      <Header/>
-
-      <Routes>
-
-        <Route path="/" element={<Home />} />
-
-        <Route path="/contato" element={<Contato />} />
-
-      </Routes>
-
-      <Footer/>
-
-    </BrowserRouter>
+    </Routes>
+  )
 }
 
-export default App;
+export default App

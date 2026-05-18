@@ -1,29 +1,47 @@
-import "../styles/header.css";
-import { Link } from "react-router-dom";
+import { Link } from 'react-router-dom'
+
+import "../styles/header.css"
 
 function Header() {
   return (
     <header className="header">
+
       <div className="header-container">
 
-        <Link className="logo" to="/">EduTech</Link>
+        <Link className="logo" to="/">
+          EduTech
+        </Link>
 
         <nav className="nav-menu">
+
           <ul className="nav-list">
 
-            <Link className="nav-link" to="/">Início</Link>
-
             <li>
-              <a className="nav-link" href="#recursos">Recursos</a>
+              <Link className="nav-link" to="/">
+                Início
+              </Link>
             </li>
 
-            <Link className="nav-link" to="/contato">Contato</Link>
+            <li>
+              <Link className="nav-link" to="/recursos">
+                Recursos
+              </Link>
+            </li>
+
+            <li>
+              <Link className="nav-link" to="/contato">
+  Contato
+</Link>
+            </li>
+
           </ul>
+
         </nav>
 
       </div>
+
     </header>
-  );
+  )
 }
 
-export default Header;
+export default Header

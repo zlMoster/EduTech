@@ -1,21 +1,33 @@
-import "../styles/heroSection.css";
+import { Link } from 'react-router-dom'
 
 function HeroSection() {
   return (
-    <section id="inicio" className="hero">
+    <section
+      id="inicio"
+      className="hero text-white d-flex align-items-center"
+    >
 
-      <div className="hero-container">
+      <div className="container text-center">
 
-        <h1 className="hero-title">Plataforma Educacional Online</h1>
+        <h1>
+          Plataforma Educacional Online
+        </h1>
 
-        <p className="hero-text">Aprenda com cursos online de forma simples e prática.</p>
+        <p className="mt-3">
+          Aprenda com cursos online de forma simples e prática.
+        </p>
 
-        <button className="hero-button">Saiba Mais</button>
+        <Link
+          to="/recursos"
+          className="btn btn-light mt-4"
+        >
+          Saiba Mais
+        </Link>
 
       </div>
 
     </section>
-  );
+  )
 }
 
-export default HeroSection;
+export default HeroSection

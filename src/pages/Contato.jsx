@@ -1,30 +1,56 @@
+import Header from "../components/Header";
+import Footer from "../components/Footer";
+
 import "../styles/contato.css";
 
 function Contato() {
   return (
-    <section className="contato">
+    <>
+      <Header />
 
-      <div className="contato-container">
+      <section className="contato">
 
-        <h1 className="contato-title">Entre em Contato</h1>
+        <div className="contato-container">
 
-        <p className="contato-text"> Tire suas dúvidas ou envie sugestões.</p>
+          <h1 className="contato-title">
+            Entre em Contato
+          </h1>
 
-        <form className="contato-form">
+          <p className="contato-text">
+            Tire suas dúvidas ou envie sugestões.
+          </p>
 
-          <input type="text" placeholder="Seu nome" className="contato-input"/>
+          <form className="contato-form">
 
-          <input type="email" placeholder="Seu email"className="contato-input"/>
+            <input
+              type="text"
+              placeholder="Seu nome"
+              className="contato-input"
+            />
 
-          <textarea placeholder="Digite sua mensagem" className="contato-textarea"></textarea>
+            <input
+              type="email"
+              placeholder="Seu email"
+              className="contato-input"
+            />
 
-          <button className="contato-button">Enviar Mensagem</button>
+            <textarea
+              placeholder="Digite sua mensagem"
+              className="contato-textarea"
+            ></textarea>
 
-        </form>
+            <button className="contato-button">
+              Enviar Mensagem
+            </button>
 
-      </div>
+          </form>
 
-    </section>
+        </div>
+
+      </section>
+
+      <Footer />
+    </>
   );
 }
 
