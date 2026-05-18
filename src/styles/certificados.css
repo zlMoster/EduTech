@@ -1,20 +1,24 @@
+/* Seção de página dos certificados */
 .certificados-page {
   min-height: 75vh;
   padding: 60px 20px;
 }
 
+/* Container centralizado para o conteúdo de certificados */
 .certificados-container {
   max-width: 900px;
   margin: 0 auto;
   text-align: center;
 }
 
+/* Título principal da página de certificados */
 .certificados-title {
   font-size: 42px;
   color: #1e293b;
   margin-bottom: 30px;
 }
 
+/* Imagem de destaque da seção de certificados */
 .certificados-image {
   width: 100%;
   max-width: 500px;
@@ -23,6 +27,7 @@
   margin-bottom: 30px;
 }
 
+/* Texto descritivo usado nos parágrafos */
 .certificados-text {
   font-size: 18px;
   color: #475569;
@@ -30,6 +35,7 @@
   margin-bottom: 20px;
 }
 
+/* Subtítulo da seção de vantagens */
 .certificados-subtitle {
   margin-top: 50px;
   margin-bottom: 25px;
@@ -37,6 +43,7 @@
   color: #2563eb;
 }
 
+/* Lista de vantagens sem marcadores padrão */
 .certificados-list {
   list-style: none;
   max-width: 600px;
@@ -44,6 +51,7 @@
   padding: 0;
 }
 
+/* Item individual de vantagem dentro da lista */
 .certificados-item {
   background-color: #f8fafc;
   margin-bottom: 15px;

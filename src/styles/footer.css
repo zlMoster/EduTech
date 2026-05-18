@@ -1,3 +1,4 @@
+/* Estiliza a área de rodapé do site */
 footer {
   background-color: #2456c9;
   color: white;
@@ -6,6 +7,7 @@ footer {
   margin-top: 40px;
 }
 
+/* Estiliza o parágrafo dentro do rodapé */
 footer p {
   margin: 0;
   font-size: 14px;

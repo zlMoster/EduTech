@@ -1,35 +1,42 @@
+/* Seção de destaques da plataforma */
 .highlights {
   padding: 80px 20px;
   background-color: white;
 }
 
+/* Container centralizado de destaque */
 .highlights-container {
   max-width: 1200px;
   margin: 0 auto;
 }
 
+/* Cabeçalho da seção de destaques */
 .highlights-header {
   text-align: center;
   margin-bottom: 50px;
 }
 
+/* Título principal da seção de destaques */
 .highlights-title {
   font-size: 36px;
   color: #1e293b;
   margin-bottom: 10px;
 }
 
+/* Subtítulo explicativo abaixo do título */
 .highlights-subtitle {
   color: #64748b;
   font-size: 18px;
 }
 
+/* Grade responsiva dos cards de destaque */
 .highlights-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 25px;
 }
 
+/* Cartão individual de destaque */
 .highlight-card {
   background-color: #f8fafc;
   padding: 35px 20px;
@@ -39,27 +46,32 @@
   transition: 0.3s;
 }
 
+/* Efeito hover no cartão de destaque */
 .highlight-card:hover {
   transform: translateY(-5px);
 }
 
+/* Número destacado dentro do card */
 .highlight-number {
   font-size: 38px;
   color: #2563eb;
   margin-bottom: 10px;
 }
 
+/* Texto explicativo dentro do card */
 .highlight-text {
   color: #334155;
   font-size: 17px;
 }
 
+/* Layout de grade para telas médias */
 @media (max-width: 900px) {
   .highlights-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
+/* Layout de grade para telas pequenas */
 @media (max-width: 600px) {
   .highlights-grid {
     grid-template-columns: 1fr;

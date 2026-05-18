@@ -1,3 +1,4 @@
+/* Seção de contato que centraliza o formulário na página */
 .contato {
   min-height: 100vh;
   padding: 80px 20px;
@@ -7,6 +8,7 @@
   align-items: center;
 }
 
+/* Bloco branco que envolve o formulário de contato */
 .contato-container {
   background-color: white;
   width: 100%;
@@ -16,6 +18,7 @@
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
 
+/* Título da página de contato */
 .contato-title {
   text-align: center;
   margin-bottom: 10px;
@@ -23,18 +26,21 @@
   color: #1e293b;
 }
 
+/* Texto explicativo abaixo do título */
 .contato-text {
   text-align: center;
   margin-bottom: 30px;
   color: #64748b;
 }
 
+/* Formulário de contato com layout em coluna */
 .contato-form {
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
 
+/* Estilo compartilhado para campos de entrada e textarea */
 .contato-input,
 .contato-textarea {
   padding: 14px;
@@ -44,11 +50,13 @@
   outline: none;
 }
 
+/* Área de texto para mensagem do usuário */
 .contato-textarea {
   min-height: 140px;
   resize: none;
 }
 
+/* Botão de envio com estilo de destaque */
 .contato-button {
   background-color: #2563eb;
   color: white;
@@ -61,6 +69,7 @@
   transition: 0.3s;
 }
 
+/* Estado hover do botão de contato */
 .contato-button:hover {
   background-color: #1d4ed8;
 }

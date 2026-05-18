@@ -1,3 +1,4 @@
+/* Seção principal de destaque na página inicial */
 .hero {
   background-color: #2456c9;
   min-height: 90vh;
@@ -7,23 +8,27 @@
   padding: 40px 20px;
 }
 
+/* Container centralizado do conteúdo do hero */
 .hero-container {
   text-align: center;
   color: white;
   max-width: 700px;
 }
 
+/* Título principal da seção hero */
 .hero-title {
   font-size: 52px;
   margin-bottom: 20px;
 }
 
+/* Texto descritivo do hero */
 .hero-text {
   font-size: 20px;
   line-height: 1.6;
   margin-bottom: 30px;
 }
 
+/* Botão de chamada para ação na seção hero */
 .hero-button {
   background-color: white;
   color: #2563eb;
@@ -37,6 +42,9 @@
   transition: 0.3s;
 }
 
+/* Botão de chamada para ação na seção hero */
 .hero-button:hover {
   background-color: #dbeafe;
 }
+
+/* Estado hover do botão hero */

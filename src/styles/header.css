@@ -1,9 +1,11 @@
+/* Barra de navegação no topo da página */
 .header {
   background-color: #2456c9;
   padding: 10px;
 
 }
 
+/* Container flexível do cabeçalho para alinhar logo e menu */
 .header-container {
   max-width: 1200px;
   margin: 0 auto;
@@ -12,11 +14,12 @@
   justify-content: space-between;
   align-items: center;
 }
+
+/* Estilo principal do link da logo */
 .logo {
   color: white;
   text-decoration: none;
 }
-
 
 .logo:visited {
   color: white;
@@ -26,6 +29,7 @@
   color: #dbeafe;
 }
 
+/* Lista de navegação em linha */
 .nav-list {
   display: flex;
   align-items: center;
@@ -35,6 +39,7 @@
   padding: 0;
 }
 
+/* Estilo dos links do menu de navegação */
 .nav-link {
   color: white !important;
   text-decoration: none;
@@ -42,8 +47,6 @@
   font-weight: 500;
   transition: 0.3s;
 }
-
-
 
 .nav-link:visited {
   color: white;
@@ -54,6 +57,7 @@
   color: #dbeafe;
 }
 
+/* Ajustes de layout e tipografia para o logo */
 .logo {
   display: flex;
   align-items: center;
@@ -64,6 +68,7 @@
   font-weight: bold;
 }
 
+/* Tamanho do ícone dentro da logo */
 .logo-icon {
   font-size: 30px;
 }
